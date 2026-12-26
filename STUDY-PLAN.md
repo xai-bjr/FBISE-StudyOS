@@ -79,3 +79,44 @@ When a topic is first learned, add it to Revision Lab. It schedules recall sessi
 3. Replace copying full chapters with closed-book recall, problems, diagrams, definitions and error correction.
 4. Keep Friday afternoon, outdoor play, Sunday gym and the 10:30 PM bedtime target protected.
 5. Use export/import to transfer progress between devices; browser storage does not sync automatically.
+
+## What to learn, what to write, and what to test
+
+Use the website's **Learn & Test Briefs** page before each subject block. The brief contains:
+- the active learning target based on topics already discussed;
+- a sequence of small learning outcomes;
+- written evidence to produce before closing the textbook;
+- the type and number of questions for the ChatGPT test;
+- a ready-to-copy prompt for a fresh, one-question-at-a-time test.
+
+### Current subject briefs
+
+| Subject | Current focus used in the planner | Evidence to produce | Test from ChatGPT |
+|---|---|---|---|
+| Mathematics | Unit 2 Logarithms: finish remaining Exercise 2.6 and Miscellaneous Exercise 2; then update to the next unit from the textbook. | Formula sheet, complete working, mistake log. | 10 new questions on laws, expansion/combination, characteristic, mantissa, antilog and applications. |
+| Biology | Chapter 2 Molecular Biology, especially nucleotides, DNA/RNA, base pairing, mRNA/tRNA/rRNA and protein synthesis. | DNA/RNA comparison, labelled synthesis diagram, base-pairing practice. | 10 questions including fresh scenarios and base-pairing applications. |
+| Chemistry | Chapter 2: solutions, solute/solvent, colloids, suspensions, solubility and saturation states. | Comparison chart, saturation examples and classification reasons. | 10 MCQ, comparison and scenario questions. |
+| Physics | Chapter 3 Dynamics-I: force, free-body diagrams, Newton's laws, mass/weight, gravitational field, momentum and impulse. | Labelled diagrams, worked numericals and law explanations. | 10 questions including three numericals and a diagram task. |
+| English | Exam writing: paragraph structure, essay planning, grammar, vocabulary and editing. | Two timed writing pieces each week plus paragraph practice. | Unseen writing prompt, editing exercise and examiner-style feedback. |
+| Urdu | Qawaid-o-Insha and composition practice. | One grammar exercise and one short composition per session. | Eight fresh grammar questions and one writing task. |
+| Islamiyat | Exact current lesson from the learner's textbook; previously discussed focus includes Chapter 2 Ahadees-e-Nabawi. | Lesson outline, key terms, short answers and one long-answer plan. | Five objective, four short and one long-answer question from the named lesson. |
+| Tarjuma-tul-Quran | Surah Maryam, first ruku, word-by-word meaning and understanding. | Word-meaning list, passage translation and sequence outline. | Ten word meanings, five context/sequence and three understanding questions. |
+
+These are initial working targets, not a claim that the entire syllabus chapter sequence is confirmed. Enter the exact remaining textbook sections in Settings as you complete each target.
+
+### Test rhythm
+
+- **After every study block:** close-book recall and a 5-question mini-check.
+- **Friday morning:** Mathematics weekly mixed test and correction; study stops by noon.
+- **Saturday:** one rotating science test and a writing task.
+- **Sunday:** cumulative test, correction and weekly planning; gym remains 10:30 AM–12:30 PM.
+- **Weeks 1–2:** baseline and Chapter 2 exit tests.
+- **Weeks 3–5:** topic tests and midpoint audit.
+- **Weeks 6–7:** coverage tests for completed textbook sections.
+- **Weeks 8–9:** timed topical papers, mock-style tests and weak-topic repair.
+
+### How to ask ChatGPT to test you
+
+Open **Learn & Test Briefs**, choose the relevant subject and press **Copy my ChatGPT test prompt**. Paste the prompt into a ChatGPT chat. Ask for one question at a time, do not accept answers before attempting, and ask for a correction round using new questions.
+
+After the test, record the score and mistake notes in the StudyOS scorebook. Add the topic to Revision Lab for Day 1, 2, 4, 8, 15 and 30 recall.
