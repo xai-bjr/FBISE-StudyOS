@@ -24,6 +24,9 @@ Pause for local prayer times and shift study blocks when necessary.
 ## Features
 
 - Daily dashboard and suggested task list
+- **Learn & Test Briefs** for all eight subjects: exact learning objectives, notebook outputs, test formats and copy-ready ChatGPT test prompts
+- Daily timetable links directly to the relevant subject brief
+- Test scorebook with mistake notes and percentage tracking
 - Weekly subject timetable
 - 30-day calendar starting 28 December 2026
 - Nine-week roadmap through 28 February 2027
@@ -31,6 +34,7 @@ Pause for local prayer times and shift study blocks when necessary.
 - Best-effort in-page alarms and browser notifications
 - 15-minute social-media timer
 - Revision lab with Day 1, 2, 4, 8, 15 and 30 reviews
+- Weekly test blueprint: Friday Mathematics assessment, Saturday rotating science/writing test, Sunday cumulative review
 - Editable targets for Mathematics, Biology, Chemistry, Physics, English, Urdu, Islamiyat and Tarjuma-tul-Quran
 - Progress saved in the current browser
 - JSON export/import to move progress between devices
