@@ -1,0 +1,38 @@
+name: Validate StudyOS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate inline JavaScript and page IDs
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+          const html = fs.readFileSync("index.html", "utf8");
+          const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+          if (!scripts.length) throw new Error("No inline JavaScript found in index.html");
+          for (const [index, match] of scripts.entries()) {
+            try {
+              new Function(match[1]);
+            } catch (error) {
+              console.error("Inline script " + (index + 1) + " failed to parse:");
+              throw error;
+            }
+          }
+          const ids = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map(match => match[1]);
+          const duplicates = ids.filter((id, index) => ids.indexOf(id) !== index);
+          if (duplicates.length) throw new Error("Duplicate HTML IDs: " + [...new Set(duplicates)].join(", "));
+          const allIds = new Set(ids);
+          const referenced = [...scripts[0][1].matchAll(/\$\(["']([^"']+)["']\)/g)].map(match => match[1]);
+          const missing = [...new Set(referenced)].filter(id => !allIds.has(id) && !id.startsWith("target-"));
+          if (missing.length) throw new Error("Missing static element IDs: " + missing.join(", "));
+          console.log("StudyOS JavaScript syntax, static element IDs and duplicate-ID checks passed.");
+          NODE
