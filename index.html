@@ -518,9 +518,19 @@ const $=id=>document.getElementById(id);
 const safeObject=value=>value&&typeof value==="object"&&!Array.isArray(value)?value:{};
 function normaliseState(raw){
  raw=safeObject(raw);
+ const topics=(Array.isArray(raw.topics)?raw.topics:[]).filter(topic=>topic&&typeof topic==="object").map(topic=>({
+  subject:SUBJECTS.includes(topic.subject)?topic.subject:"Mathematics",
+  name:String(topic.name||"").slice(0,200),
+  learned:typeof topic.learned==="string"?topic.learned:"",
+  reviews:(Array.isArray(topic.reviews)?topic.reviews:[]).filter(review=>review&&typeof review==="object").map(review=>({
+   day:Number(review.day)||0,
+   date:typeof review.date==="string"?review.date:"",
+   done:!!review.done
+  }))
+ })).filter(topic=>topic.name);
  return {
-  tasks:safeObject(raw.tasks),topics:Array.isArray(raw.topics)?raw.topics:[],targets:safeObject(raw.targets),
-  focus:safeObject(raw.focus),social:safeObject(raw.social),testLog:Array.isArray(raw.testLog)?raw.testLog:[]
+  tasks:safeObject(raw.tasks),topics:topics,targets:safeObject(raw.targets),
+  focus:safeObject(raw.focus),social:safeObject(raw.social),testLog:Array.isArray(raw.testLog)?raw.testLog.filter(item=>item&&typeof item==="object"):[]
  };
 }
 function loadState(){
@@ -562,7 +572,7 @@ function showToast(message){
  clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),3100);
 }
 function navigate(page){
- if(!$ (page))return;
+ if(!$(page))return;
  document.querySelectorAll(".page").forEach(section=>section.classList.toggle("active",section.id===page));
  document.querySelectorAll(".nav button").forEach(button=>button.classList.toggle("active",button.dataset.page===page));
  $("crumb").textContent=page.toUpperCase();
@@ -836,8 +846,9 @@ function setupEvents(){
  $("importFile").addEventListener("change",async event=>{
   const file=event.target.files&&event.target.files[0];if(!file)return;
   try{
-   const imported=normaliseState(JSON.parse(await file.text()));
-   if(!Array.isArray(imported.topics)||!imported.tasks||!imported.targets)throw new Error("Invalid structure");
+   const parsed=JSON.parse(await file.text());
+   if(!parsed||typeof parsed!=="object"||Array.isArray(parsed)||!Array.isArray(parsed.topics)||!parsed.tasks||!parsed.targets)throw new Error("Invalid structure");
+   const imported=normaliseState(parsed);
    state=imported;saveState();renderAll();showToast("Backup restored successfully.");
   }catch(error){showToast("That file is not a valid StudyOS backup.");}
   event.target.value="";
