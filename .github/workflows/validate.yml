@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Download the page source
         env:
-          SOURCE_REF: \${{ github.head_ref || github.ref_name }}
+          SOURCE_REF: ${{ github.head_ref || github.ref_name }}
         run: |
           curl --fail --location --retry 3 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$SOURCE_REF/index.html" --output index.html
 
