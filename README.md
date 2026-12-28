@@ -1,59 +1,50 @@
 # StudyOS — FBISE Grade 9
 
-A responsive, single-file study planner built around your routine and March 2027 school start.
+A responsive, 3D-inspired study command centre for a personal FBISE Class 9 preparation plan ahead of the March 2027 school start.
 
-## Open the planner
-
-After GitHub Pages is enabled, visit:
+## Live planner
 
 https://xai-bjr.github.io/FBISE-StudyOS/
 
-## Your fixed routine
+## What it includes
 
-- 7:30–9:00 AM: wake up, Quran and breakfast
-- 9:00 AM: first study block
-- Around 1:00 PM: lunch and prayer
-- 4:00–6:00 PM: outdoor play every day
-- Sunday 10:30 AM–12:30 PM: gym
-- Friday: study ends at noon; afternoon is protected
-- 10:30 PM: target bedtime
-- 15 minutes: planned social-media window
+- A dark, layered interface with a CSS 3D learning orb, glass-style panels and responsive navigation.
+- A daily dashboard with task completion, focus-time tracking, revision-due count and roadmap position.
+- A weekly timetable that protects prayer, lunch, outdoor play, Sunday gym and Friday afternoon.
+- Subject-specific **Learn & Test Briefs** for Mathematics, Biology, Chemistry, Physics, English, Urdu, Islamiyat and Tarjuma-tul-Quran.
+- Copy-ready ChatGPT prompts for fresh, one-question-at-a-time tests.
+- A 30-day calendar and a nine-week preparation roadmap ending on 28 February 2027.
+- A focus timer with 25-, 45- and 60-minute sessions.
+- A 15-minute social-media timer.
+- A spaced-revision queue for Day 1, 2, 4, 8, 15 and 30.
+- A test scorebook with marks, percentages and mistake notes.
+- Editable subject targets and JSON backup export/import.
 
-Pause for local prayer times and shift study blocks when necessary.
+## Current routine
 
-## Features
+| Time | Plan |
+|---|---|
+| 7:30–9:00 AM | Wake, Quran and breakfast |
+| 9:00 AM | First study block |
+| Around 1:00 PM | Lunch and prayer |
+| 4:00–6:00 PM | Outdoor play |
+| Sunday 10:30 AM–12:30 PM | Gym |
+| Friday after 12:00 PM | Protected time off |
+| 10:30 PM | Target bedtime |
+| 15 minutes | Planned social-media window |
 
-- Daily dashboard and suggested task list
-- **Learn & Test Briefs** for all eight subjects: exact learning objectives, notebook outputs, test formats and copy-ready ChatGPT test prompts
-- Daily timetable links directly to the relevant subject brief
-- Test scorebook with mistake notes and percentage tracking
-- Weekly subject timetable
-- 30-day calendar starting 28 December 2026
-- Nine-week roadmap through 28 February 2027
-- 25-, 45- and 60-minute focus timer
-- Best-effort in-page alarms and browser notifications
-- 15-minute social-media timer
-- Revision lab with Day 1, 2, 4, 8, 15 and 30 reviews
-- Weekly test blueprint: Friday Mathematics assessment, Saturday rotating science/writing test, Sunday cumulative review
-- Editable targets for Mathematics, Biology, Chemistry, Physics, English, Urdu, Islamiyat and Tarjuma-tul-Quran
-- Progress saved in the current browser
-- JSON export/import to move progress between devices
+Prayer times take priority. Shift a study block when needed rather than rushing prayer or removing protected breaks.
 
-## Enable GitHub Pages
+## Data and privacy
 
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose branch **main** and folder **/(root)**, then save.
-4. After deployment completes, open the website URL above.
+Study data is stored in the current browser on the current device. It is not uploaded to a server and does not automatically sync between a phone and a computer. Use **Settings & Backups → Export backup** on one device and import that JSON file on the other.
 
-## Reminder limitation
+Timers, sounds and browser notifications are best-effort while the page is open and active. They are not guaranteed after the browser closes or a device sleeps. Keep a built-in phone alarm as a backup.
 
-This is a static website. Timers, in-page alarms and browser notifications are best-effort while the page is open and the browser is active. They are not guaranteed when the browser is closed, the device sleeps, or the operating system suspends the page. Keep your phone's built-in alarm as a backup.
+## Validation
 
-## Privacy and backups
-
-Study data stays in local browser storage on each device. It is not uploaded to a server and does not automatically sync between your phone and computer. Use **Settings → Export backup** on one device and **Import backup** on the other.
+A GitHub Actions workflow checks the embedded JavaScript syntax, duplicate HTML IDs and references to missing static page elements on pushes and pull requests.
 
 ## Study method
 
-Learn a small section, close the book, recall it from memory, check mistakes, then schedule revision. Use the website's subject targets to enter exact textbook sections. The planner deliberately avoids guessing chapter counts that have not been confirmed.
+Study one small section, close the book, recall it from memory, check mistakes and schedule revision. Enter the exact textbook section in Settings as you complete each target. The planner avoids guessing chapter sequences that have not been confirmed.
